@@ -217,9 +217,9 @@ def fig_telemetry(t, s):
 
 EVENTS = [
     ("2021.03", "GitHub 시작", "first repositories"),
-    ("2026.08", "Showmoa", "CTO · data sync"),
-    ("2026.10", "test moa", "realtime chat"),
-    ("2026.11", "Pawmento", "infra · CI"),
+    ("2026.08", "쇼모아", "CTO · data sync"),
+    ("2026.10", "Test Moa", "realtime chat"),
+    ("2026.11", "PawMento", "community · CI"),
     ("NOW", "구직 중", "junior backend"),
 ]
 
@@ -247,7 +247,7 @@ def fig_timeline(t):
     <text class="{'accent' if last else 'ink'}" x="{tx}" y="{y + 40}" font-size="17" text-anchor="{anchor}">{esc(title)}</text>
     <text class="muted" x="{tx}" y="{y + 64}" font-size="14" text-anchor="{anchor}">{esc(sub)}</text>
   </g>""")
-    return svg(t, 200, "연표: 2021 GitHub 시작, 2026 Showmoa, test moa, Pawmento, 지금 신입 백엔드 구직 중", "".join(parts) + "\n")
+    return svg(t, 200, "연표: 2021 GitHub 시작, 2026 쇼모아, Test Moa, PawMento, 지금 신입 백엔드 구직 중", "".join(parts) + "\n")
 
 
 # ── 실행 ─────────────────────────────────────────────
